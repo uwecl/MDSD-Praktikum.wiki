@@ -7,8 +7,8 @@ Welcome to the MDSD-Praktikum wiki!
 > contexts are connected by an assembly connector they either have to be allocated on the
 > same container or the containers on which they are allocated have to be linked. 
 
-    context EnvironmentVT
-    self.assemblyconnectors->forall( a |a.RequiredRole.GetContainer() == a.ProvidedRole.GetContainer() || 
+    context AllocationContext
+    AssemblyConnectors->forall( a | a.RequiredRole.GetContainer() == a.ProvidedRole.GetContainer() || 
     isLinked(a.RequiredRole.GetContainer(), a.ProvidedRole.GetContainer())
 
-TODO: Queries (Wie kann man auf AllocationContext zugreifen?)
+TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
