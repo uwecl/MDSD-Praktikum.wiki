@@ -16,6 +16,8 @@ TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
     context AllocationContext
-    inv: self.assemblyContext.component.oclIsTypeOf(CompositeComponent) == false
+    ???
 
-*Anmerkung: Ergibt das so Sinn?*
+~~inv: self.assemblyContext.component.oclIsTypeOf(CompositeComponent) == false~~
+
+*Anmerkung: Ergibt das so Sinn?* Nein, noch nicht.
