@@ -3,6 +3,7 @@ Welcome to the MDSD-Praktikum wiki!
 
 # Metamodel
 ## Constraints (WIP)
+### AssemblyContextConsistentInv
 > If the roles of two assembly
 > contexts are connected by an assembly connector they either have to be allocated on the
 > same container or the containers on which they are allocated have to be linked. 
@@ -12,7 +13,7 @@ Welcome to the MDSD-Praktikum wiki!
     isLinked(a.RequiredRole.GetContainer(), a.ProvidedRole.GetContainer())
 
 TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
-
+### CompositeComponentInv
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
     context AllocationContext
