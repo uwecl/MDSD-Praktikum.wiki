@@ -1,3 +1,0 @@
-## Zusätzliche Informationen zum Metamodel-Editor [Tutorial](http://eclipsesource.com/blogs/tutorials/emf-tutorial/)
-
-... you need to change, in the Properties tab of your genmodel, the model directory, in order to avoid weird behavior (particularly if the project you are working in was not set as a “Java project”): please change the property called `Model Directory` (in the Model folder), to `/MyFirstEMFSamples.model/src`, so that the EMF source code is generated in a new empty project that will exclusively contain this source code.
