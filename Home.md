@@ -17,8 +17,7 @@ TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
     class AssemblyContext{
-    invariant NestedContextAllocation : self.CompositeComponent = null or 
-    (self.CompositeComponent <> null and self.AllocationContext = null);
+    invariant NestedContextAllocation : self.CompositeComponent = null or self.CompositeComponent <> null and self.AllocationContext = null);
     ... }
 
 
