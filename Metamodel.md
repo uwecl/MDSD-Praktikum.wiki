@@ -1,0 +1,1 @@
+Verschiedene Aspekte des Metamodels für Component Based Systems
