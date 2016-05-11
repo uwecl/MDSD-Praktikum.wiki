@@ -13,11 +13,14 @@ Welcome to the MDSD-Praktikum wiki!
     isLinked(a.RequiredRole.GetContainer(), a.ProvidedRole.GetContainer())
 
 TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
-### CompositeComponentInv
+### NestedContextAllocation
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
-    context AllocationContext
-    ???
+    class AssemblyContext{
+    invariant NestedContextAllocation : ((self.CompositeComponent = null) or 
+    (self.CompositeComponent <> null and self.AllocationContext = null);
+    ... }
+
 
 ~~inv: self.assemblyContext.component.oclIsTypeOf(CompositeComponent) == false~~
 
