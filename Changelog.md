@@ -1,0 +1,21 @@
+# Meta-Modell
+
++ `Environment` Klasse hinzugefügt, welche `Container` und `Links` aggregiert.
+
++  `Repository` Klasse hinzugefügt, um `Components` und `Interfaces` zu aggregieren.
+
++ Richtung der Assoziation zwischen `ComponentBasedSystem` und `AssemblyContext` getauscht. Das System verwaltet die Instanzen der Komponenten (`AssemblyContexts`), nicht umgekehrt.
+
++ Falsche Referenz zwischen `AllocationContext` und `Component` gelöscht und durch eine Referenz zwischen `AssemblyContext` und `Component` ersetzt.
+
++ Referenz zwischen `AssemblyContext` und `Role` entfernt, weil bereits über die `Component` spezifiziert.
+
++ `CompositeComponent` aggregiert jetzt `AssemblyContexts` statt `Components`.
+
++ `Types` angepasst
+    + Types werden jetzt von `ComponentBasedSystem` aggregiert.
+    + `Simple`-Type enthält ein Attribut `kind`, welches die Art des Simple-Type angibt.
+    + Arten von Simple-Types werden durch das Enum `simpleTypes` definiert.
+    + `Complex`-Types aggregieren mind. 2 `Simple`-Types
+
+
