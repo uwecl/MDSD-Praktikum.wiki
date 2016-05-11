@@ -1,6 +1,6 @@
 Verschiedene Aspekte des Metamodels für Component Based Systems
 ## Constraints (WIP)
-### AssemblyContextConsistentInv
+### AssemblyContextConsistent
 > If the roles of two assembly
 > contexts are connected by an assembly connector they either have to be allocated on the
 > same container or the containers on which they are allocated have to be linked. 
