@@ -18,4 +18,6 @@
     + Arten von Simple-Types werden durch das Enum `simpleTypes` definiert.
     + `Complex`-Types aggregieren mind. 2 `Simple`-Types
 
++ `Components` aggregieren jetzt Rollen, anstelle auf `Interfaces` zu referenzieren. Jede Rolle wiederum referenziert ein `Interface`.
+
 
