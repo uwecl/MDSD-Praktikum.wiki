@@ -20,4 +20,6 @@
 
 + `Components` aggregieren jetzt Rollen, anstelle auf `Interfaces` zu referenzieren. Jede Rolle wiederum referenziert ein `Interface`.
 
++ `DelegationConnectors` werden jetzt von `CompositeComponents` aggregiert und referenzieren auf zwei Rollen.
 
+    + *Zum Verständnis:* `DelegationConnectors` verbinden die provided Schnittstelle einer inneren Komponente mit der provided Schnittstelle der `CompositeComponent` oder die required Schnittstelle einer inneren Komponente mit der required Schnittstelle der `CompositeComponent`. Für jede Schnittstelle der `CompositeComponent` muss daher ein `DelegationConnector` existieren.
