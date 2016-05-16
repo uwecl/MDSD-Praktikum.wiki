@@ -23,6 +23,11 @@ if it is allocated inside a CompositeComponent.
     self.allocationcontext->select(a | a.assemblycontext.component.oclIsTypeOf(CompositeComponent)).
     assemblycontext.component.oclAsType(CompositeComponent)
 
+### DelegationConnectorRolesType
+Constraint ensures that the roles of the delegation connector are both either required or provided type
+
+    invariant DelegationConnectorRolesType :		 
+    self.role->first().oclType() = self.role->last().oclType();  
 
 ## Metamodel-Editor 
 
