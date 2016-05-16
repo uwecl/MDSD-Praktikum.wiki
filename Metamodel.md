@@ -13,8 +13,7 @@ TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
 ### NestedComponentAllocation
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
-Constraint prohibits allocation of an assemblyContext (specified in AllocationContext),
-if it is allocated inside a CompositeComponent.
+Ein `AssemblyContext` darf nicht allokiert werden, wenn es sich in einer `CompositeComponent` befindet
 
     class Allocation{
     [...]
@@ -25,28 +24,32 @@ if it is allocated inside a CompositeComponent.
 
 ### Delegation Connector
 #### DelegationConnectorRolesType
-Constraint ensures that the roles of the delegation connector are both either required or provided type
+Die beiden Rollen des `DelegationConnector` müssen entweder **beides** `RequiredRoles` oder **beides** `ProvidedRoles` sein.
 
     invariant DelegationConnectorRolesType :		 
     self.role->first().oclType() = self.role->last().oclType();  
 
 #### DelegationConnector Roles Interface
-Constraint ensures that the interface of the roles are the same
+Die Interfaces der beiden Rollen im `DelegationConnector` müssen gleich sein
 
     invariant DelegationConnectorRolesInterface :		 
     self.role->first().interface = self.role->last().interface;
 
 #### Same Interface Delegated 
-Ensures that the delegated role of the composite component is also in the delegation connector 
-Includes for the providedrole -sequence type and IncludesAll because of the requiredrole - OrderedSet type  
+Eine der beiden Rollen des `DelegationConnector `muss gleichzeitig eine Rolle der `CompositeComponent `sein, welche den `DelegationConnector `aggregiert.
+`Includes `für den `providedrole sequence `Typ und `IncludesAll` da `requiredrole` den `OrderedSet` Typ hat.
 
     invariant SameInterfaceDelegated : self.delegationconnector->
     forAll( d | d.role->includes(providedrole) or d.role->includesAll(requiredrole));
-  
+
+#### Role Count 		
+Die Anzahl der Rollen einer `CompositeComponent` muss gleich der Anzahl der `DelegationConnectors` sein.
+		
+    invariant RoleCount :
+    self.delegationconnector->size() = self.requiredrole->size() + self.providedrole->size();  
 
 ## Metamodel-Editor 
 
 [Tutorial](http://eclipsesource.com/blogs/tutorials/emf-tutorial/)
 
 ... you need to change, in the Properties tab of your genmodel, the model directory, in order to avoid weird behavior (particularly if the project you are working in was not set as a “Java project”): please change the property called `Model Directory` (in the Model folder), to `/MyFirstEMFSamples.model/src`, so that the EMF source code is generated in a new empty project that will exclusively contain this source code.
-
