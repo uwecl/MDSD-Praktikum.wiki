@@ -10,13 +10,18 @@ Verschiedene Aspekte des Metamodels für Component Based Systems
     isLinked(a.RequiredRole.GetContainer(), a.ProvidedRole.GetContainer())
 
 TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
-### NestedContextAllocation
+### NestedComponentAllocation
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
-    class AssemblyContext{
-    invariant NestedContextAllocation : self.CompositeComponent = null or 
-    (self.CompositeComponent <> null and self.AllocationContext = null);
-    ... }
+Constraint prohibits allocation of an assemblyContext (specified in AllocationContext),
+if it is allocated inside a CompositeComponent.
+
+    class Allocation{
+    [...]
+    invariant NestedComponentAllocation: 
+    let composites : Collection(CompositeComponent) = 
+    self.allocationcontext->select(a | a.assemblycontext.component.oclIsTypeOf(CompositeComponent)).
+    assemblycontext.component.oclAsType(CompositeComponent)
 
 
 ## Metamodel-Editor 
