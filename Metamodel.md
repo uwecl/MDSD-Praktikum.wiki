@@ -30,11 +30,19 @@ Constraint ensures that the roles of the delegation connector are both either re
     invariant DelegationConnectorRolesType :		 
     self.role->first().oclType() = self.role->last().oclType();  
 
-#### DelegationConnectorRolesInterface
+#### DelegationConnector Roles Interface
 Constraint ensures that the interface of the roles are the same
 
     invariant DelegationConnectorRolesInterface :		 
-    self.role->first().interface = self.role->last().interface;  
+    self.role->first().interface = self.role->last().interface;
+
+#### Same Interface Delegated 
+Ensures that the delegated role of the composite component is also in the delegation connector 
+Includes for the providedrole -sequence type and IncludesAll because of the requiredrole - OrderedSet type  
+
+    invariant SameInterfaceDelegated : self.delegationconnector->
+    forAll( d | d.role->includes(providedrole) or d.role->includesAll(requiredrole));
+  
 
 ## Metamodel-Editor 
 
