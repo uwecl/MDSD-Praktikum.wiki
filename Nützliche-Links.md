@@ -15,3 +15,4 @@
 ## Xtext
 
 * [https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html](https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html)
+* [http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel)
