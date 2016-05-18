@@ -23,3 +23,7 @@
 + `DelegationConnectors` werden jetzt von `CompositeComponents` aggregiert und referenzieren auf zwei Rollen.
 
     + *Zum Verständnis:* `DelegationConnectors` verbinden die provided Schnittstelle einer inneren Komponente mit der provided Schnittstelle der `CompositeComponent` oder die required Schnittstelle einer inneren Komponente mit der required Schnittstelle der `CompositeComponent`. Für jede Schnittstelle der `CompositeComponent` muss daher ein `DelegationConnector` existieren.
+
++ `AssemblyConnectors` werden jetzt von `ComponentBasedSystem` aggregiert. Bisher war das noch nicht modelliert. Damit ist es nun möglich, `AssemblyConnectors` für das *MediaStore*-Beispiel anzulegen.
+
++ `AssemblyConnectors` haben jetzt einen Namen, um sie im *MediaStore*-Modell besser unterscheiden zu können.
