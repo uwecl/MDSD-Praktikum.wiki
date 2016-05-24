@@ -31,3 +31,7 @@ Damit die `.ecore`- und `.genmodel`-Dateien gefunden werden können, muss der Wo
            // ...
         }
     }
+
+Im Abschnitt `language` muss zudem die folgende Zeile mit dem Pfad zur `referencedResource` ergänzt werden:
+
+    referencedResource = "platform:/resource/ComponentBasedSystem/model/ComponentBasedSystem.genmodel"
