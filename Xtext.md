@@ -32,6 +32,9 @@ Damit die `.ecore`- und `.genmodel`-Dateien gefunden werden können, muss der Wo
         }
     }
 
-Im Abschnitt `language` muss zudem die folgende Zeile mit dem Pfad zur `referencedResource` ergänzt werden:
+Im Abschnitt `language` muss zudem die folgende Zeile mit dem Pfad zur `referencedResource` ergänzt werden (wenn nicht bereits vorhanden):
 
     referencedResource = "platform:/resource/ComponentBasedSystem/model/ComponentBasedSystem.genmodel"
+
+## Generieren der Grammatik
+Zum Generieren der Grammatik muss der Workflow gestartet werden. Dies geschieht mit Rechtsklick auf die `GenerateMyDsl.mwe2`-Datei und `Run as > MWE2 Workflow`.
