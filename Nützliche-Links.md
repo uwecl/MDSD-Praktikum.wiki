@@ -18,6 +18,7 @@
 * [http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel)
 
 ## Modelltransformation
+Das Palladio Metamodell ist unter diesem [Link](https://sdqweb.ipd.kit.edu/wiki/PCM_Development/Exploring_the_PCM_metamodel) zu finden.
 
 ### QVT
 * [https://sdqweb.ipd.kit.edu/wiki/QVT](https://sdqweb.ipd.kit.edu/wiki/QVT)
