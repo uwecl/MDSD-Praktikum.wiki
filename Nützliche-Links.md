@@ -16,3 +16,7 @@
 
 * [https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html](https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html)
 * [http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtext+1+-+Creating+a+Grammar+for+an+Existing+Metamodel)
+
+## Modelltransformation
+### ATL
+* [http://ac.els-cdn.com/S0167642308000439/1-s2.0-S0167642308000439-main.pdf?_tid=e2c28818-2764-11e6-a1ae-00000aacb362&acdnat=1464722673_0833f1a59fa54c894b0a7e2c583473c3](http://ac.els-cdn.com/S0167642308000439/1-s2.0-S0167642308000439-main.pdf?_tid=e2c28818-2764-11e6-a1ae-00000aacb362&acdnat=1464722673_0833f1a59fa54c894b0a7e2c583473c3)
