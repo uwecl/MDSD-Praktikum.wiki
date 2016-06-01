@@ -27,3 +27,5 @@
 + `AssemblyConnectors` werden jetzt von `ComponentBasedSystem` aggregiert. Bisher war das noch nicht modelliert. Damit ist es nun möglich, `AssemblyConnectors` für das *MediaStore*-Beispiel anzulegen.
 
 + `AssemblyConnectors` haben jetzt einen Namen, um sie im *MediaStore*-Modell besser unterscheiden zu können.
+
++ `AssemblyConnectors`haben jetzt zwei Referenzen auf `AssemblyContexts`. Damit sind sie zu diesen eindeutig zuweisbar, was für das Constraint `AssemblyContextConsistent` benötigt wird.
