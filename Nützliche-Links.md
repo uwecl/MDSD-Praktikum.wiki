@@ -25,4 +25,4 @@ Das Palladio Metamodell ist unter diesem [Link](https://sdqweb.ipd.kit.edu/wiki/
 
 ### ATL
 * [ATL: A model transformation tool](http://ac.els-cdn.com/S0167642308000439/1-s2.0-S0167642308000439-main.pdf?_tid=e2c28818-2764-11e6-a1ae-00000aacb362&acdnat=1464722673_0833f1a59fa54c894b0a7e2c583473c3)
-* [https://www.eclipse.org/atl/atlTransformations/](https://www.eclipse.org/atl/atlTransformations/)
+* [https://www.eclipse.org/atl/documentation/](https://www.eclipse.org/atl/documentation/)
