@@ -19,6 +19,7 @@
 
 ## Modelltransformation
 Das Palladio Metamodell ist unter diesem [Link](https://sdqweb.ipd.kit.edu/wiki/PCM_Development/Exploring_the_PCM_metamodel) zu finden.
+Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337) über das Palladio Model mit Diagrammen 
 
 ### QVT
 * [https://sdqweb.ipd.kit.edu/wiki/QVT](https://sdqweb.ipd.kit.edu/wiki/QVT)
