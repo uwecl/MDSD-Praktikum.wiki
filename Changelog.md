@@ -29,3 +29,5 @@
 + `AssemblyConnectors` haben jetzt einen Namen, um sie im *MediaStore*-Modell besser unterscheiden zu können.
 
 + `AssemblyConnectors`haben jetzt zwei Referenzen auf `AssemblyContexts`. Damit sind sie zu diesen eindeutig zuweisbar, was für das Constraint `AssemblyContextConsistent` benötigt wird.
+
++ `ComponentBasedSystem` hat jetzt Kompositionen anstatt Referenzen zu `Environment`, `Allocation` und `Repository`. Somit ist `ComponentBasedSystem` das Root Element, welche ALLE anderen Klassen aggregiert und nicht nur teilweise referenziert.
