@@ -30,6 +30,8 @@
 
 + `AssemblyConnectors`haben jetzt zwei Referenzen auf `AssemblyContexts`. Damit sind sie zu diesen eindeutig zuweisbar, was für das Constraint `AssemblyContextConsistent` benötigt wird.
 
+    + Die Referenzliste wird aufgeteilt in eine RequiredAssemblyContext` und eine `ProvidedAssemblyReferenz`um den Zugriff zu erleichtern. Sonst müsste überprüft werden, welcher Context zu der provided/required Rolle gehört, was z.B. bei dem Constraints `AssemblyConnectorsConsistent` benötigt wird. 
+
 + Attribut `name` zu `Environment`-Klasse hinzugefügt (für Xtext).
 
 + `ComponentBasedSystem` hat jetzt Kompositionen anstatt Referenzen zu `Environment`, `Allocation` und `Repository`. Somit ist `ComponentBasedSystem` das Root Element, welche ALLE anderen Klassen aggregiert und nicht nur teilweise referenziert.
