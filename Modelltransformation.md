@@ -3,6 +3,11 @@ Die Modelltransformation in das Palladio Modell (PCM) wird mit ATL realisiert. N
 
 Die Implementierung der Transformation befindet sich im Branch [modelTransformation](https://github.com/uwecl/MDSD-Praktikum/tree/modelTransformation).
 
+# QVT-O
+## Installation
+Über den Eclipse Marketplace muss **QVT Operational** 3.6 installiert werden.
+
+
 # ATL
 ## Installation
 Über den Eclipse Marketplace muss **ATL 3.5** installiert werden.
