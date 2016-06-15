@@ -7,6 +7,8 @@ Die Implementierung der Transformation befindet sich im Branch [modelTransformat
 ## Installation
 Über den Eclipse Marketplace muss **QVT Operational** 3.6 installiert werden.
 
+## Ausführen einer Transformation
+Sollte im Projekt-Ordner noch kein `.launch`-File vorhanden sein, müssen zum Ausführen einer Transformation zuerst ein paar Einstellungen vorgenommen werden. Dazu auf der `.qvto`-Datei über Rechtsklick `Run as > Run Configurations` unter `Operational QVT Interpreter` für die Transformation ein Input- und Output-Model festlegen. Die beiden Modelle liegen im Projekt `CBS2PCMQVTo` unter `/models/*`.
 
 # ATL
 ## Installation
