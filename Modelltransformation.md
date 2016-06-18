@@ -8,7 +8,31 @@ Die Implementierung der Transformation befindet sich im Branch [modelTransformat
 Über den Eclipse Marketplace muss **QVT Operational** 3.6 installiert werden.
 
 ## Ausführen einer Transformation
-Sollte im Projekt-Ordner noch kein `.launch`-File vorhanden sein, müssen zum Ausführen einer Transformation zuerst ein paar Einstellungen vorgenommen werden. Dazu auf der `.qvto`-Datei über Rechtsklick `Run as > Run Configurations` unter `Operational QVT Interpreter` für die Transformation ein Input- und Output-Model festlegen. Die beiden Modelle liegen im Projekt `CBS2PCMQVTo` unter `/models/*`.
+Sollte im Projekt-Ordner noch kein `.launch`-File vorhanden sein, müssen zum Ausführen einer Transformation zuerst ein paar Einstellungen vorgenommen werden. Dazu auf der `.qvto`-Datei über Rechtsklick `Run as > Run Configurations` unter `Operational QVT Interpreter` für die Transformation ein Input- und Output-Model festlegen.
+
+## QVToDemo
+Im Branch `QVTODemo` liegt ein Beispiel QVTo-Projekt für die Transformation eines CBS in ein PCM. **Folgende Punkte müssen beachtet werden, damit dieses Beispiel ausgeführt werden kann.** Das Beispiel orientiert sich an diesem (http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/)[QVTo-Tutorial].
+
+### CBS Plug-ins "installieren"
+Im Verzeichnis `eclipse/CBS-PlugIn-Export/` liegen `.jar`-Dateien unseres Metamodells (ComponentBasedSystem). Diese müssen in den Plugin-Ordner eurer Eclipse Instanz kopiert werden. Anschließend Eclipse starten.
+
+### Projekt in Eclipse Workspace einbinden
+**Leider ist es bisher nicht möglich das QVTo-Projekt in den eigenen Eclipse-Workspace zu *verlinken*.** Es muss deshalb in den Workspace *kopiert* werden! Das geht auch über `Import > Existing Projects into Workspace`. Dort muss dann jedoch bei *Copy projects into workspace* ein Haken gesetzt werden.
+
+### Aufbau Projekt
+Das Projekt ist wie folgt strukturiert:
+
+    input/                                       # Enthält alle Input-Modelle
+        simpleRepository.componentbasedsystem    # Einfaches CBS-Modell mit einem Repository
+
+    output/                                      # Enthält das transformierte Modell
+    
+    transforms/                                  # Enthält das eigentliche Transformation
+         CBS2PCM.launch                          # Konfigurations-Datei für die Transformation
+         CBS2PCM.qvto                            # Transformations-Datei
+
+### Transformationsergebnis
+Als Ergebnis der Transformation sollte im `output/`-Verzeichnis eine neues PCM-Modell erstellt werden. Dieses Modell sollte im Falle des `input/simpleRepository.componentbasedsystem`-Eingabemodells ein PCM-Repository-Element mit Namen, Id und Beschreibung enthalten.
 
 # ATL
 ## Installation
