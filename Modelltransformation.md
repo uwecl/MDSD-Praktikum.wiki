@@ -11,7 +11,7 @@ Die Implementierung der Transformation befindet sich im Branch [modelTransformat
 Sollte im Projekt-Ordner noch kein `.launch`-File vorhanden sein, müssen zum Ausführen einer Transformation zuerst ein paar Einstellungen vorgenommen werden. Dazu auf der `.qvto`-Datei über Rechtsklick `Run as > Run Configurations` unter `Operational QVT Interpreter` für die Transformation ein Input- und Output-Model festlegen.
 
 ## QVToDemo
-Im Branch `QVTODemo` liegt ein Beispiel QVTo-Projekt für die Transformation eines CBS in ein PCM. **Folgende Punkte müssen beachtet werden, damit dieses Beispiel ausgeführt werden kann.** Das Beispiel orientiert sich an diesem (http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/)[QVTo-Tutorial].
+Im Branch (https://github.com/uwecl/MDSD-Praktikum/tree/QVTODemo)[QVTODemo] liegt ein Beispiel QVTo-Projekt für die Transformation eines CBS in ein PCM. **Folgende Punkte müssen beachtet werden, damit dieses Beispiel ausgeführt werden kann.** Das Beispiel orientiert sich an diesem (http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/)[QVTo-Tutorial].
 
 ### CBS Plug-ins "installieren"
 Im Verzeichnis `eclipse/CBS-PlugIn-Export/` liegen `.jar`-Dateien unseres Metamodells (ComponentBasedSystem). Diese müssen in den Plugin-Ordner eurer Eclipse Instanz kopiert werden. Anschließend Eclipse starten.
