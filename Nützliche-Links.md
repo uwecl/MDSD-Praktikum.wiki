@@ -25,7 +25,7 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 * [https://sdqweb.ipd.kit.edu/wiki/QVT](https://sdqweb.ipd.kit.edu/wiki/QVT)
 * [http://www.omg.org/spec/QVT/1.2/PDF/] (http://www.omg.org/spec/QVT/1.2/PDF/)
 * [IntroductionToMOFQVT](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=0ahUKEwi09___06nNAhVBIpoKHaHaD9MQFggxMAI&url=http%3A%2F%2Fwww.eclipse.org%2Fgmt%2Fomcw%2Fresources%2Fchapter10%2Fdownloads%2FIntroductionToMOFQVT.INRIA.ppt&usg=AFQjCNFbiGM7jHiUwffvScs99pDEDwIl3Q&sig2=aOFc5BV36gR32gy4KlC3XA&bvm=bv.124272578,d.bGs&cad=rja)
-* [http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/](http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/
+* [http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/](http://www.levysiqueira.com.br/2011/01/eclipse-qvto-hello-world/)
 
 
 ### ATL
