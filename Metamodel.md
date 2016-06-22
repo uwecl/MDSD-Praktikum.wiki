@@ -9,7 +9,8 @@ Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt 
 4. Plug-Ins in Eclipse kopieren (in den `Eclipse/Plugins`)
 5. Eclipse starten
 6. Änderungen im Wiki dokumentieren: [Changelog](https://github.com/uwecl/MDSD-Praktikum/wiki/Changelog)
-7. Git-Commit erstellen (Wenn möglich Issue verlinken)
+7. Modell-Instanz (Media File System) entsprechend anpassen
+8. Git-Commit erstellen (Wenn möglich Issue verlinken)
 
 ## Constraints (WIP)
 ### AssemblyContextConsistent
