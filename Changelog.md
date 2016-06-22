@@ -38,3 +38,4 @@
 
 + `BehaviourDescription`aggregiert jetzt `DescriptionElements`, von welcher `InternalAction`, `ExternalCall`, `Loop `und `Branch `erben. `Loop `und `Branch `können weitere `DescriptionElements` aggregieren. Erst dadurch kann eine vollständige `BehaviourDescription `erstellt werden (ähnlich wie in Palladio).
 
++ `ComponentBasedSystem`hat jetzt 0..* Referenzen auf `RequiredRole`und 1..* Referenzen auf `ProvidedRole`. Damit kann das System Rollen nach außen anbieten und benötigen. Da diese Rollen schon für die `Components` angelegt wurden, werden sie nur referenziert.
