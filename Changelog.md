@@ -35,3 +35,6 @@
 + Attribut `name` zu `Environment`-Klasse hinzugefügt (für Xtext).
 
 + `ComponentBasedSystem` hat jetzt Kompositionen anstatt Referenzen zu `Environment`, `Allocation` und `Repository`. Somit ist `ComponentBasedSystem` das Root Element, welche ALLE anderen Klassen aggregiert und nicht nur teilweise referenziert.
+
++ `BehaviourDescription`aggregiert jetzt `DescriptionElements`, von welcher `InternalAction`, `ExternalCall`, `Loop `und `Branch `erben. `Loop `und `Branch `können weitere `DescriptionElements` aggregieren. Erst dadurch kann eine vollständige `BehaviourDescription `erstellt werden (ähnlich wie in Palladio).
+
