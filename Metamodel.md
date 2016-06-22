@@ -4,7 +4,7 @@ Verschiedene Aspekte des Metamodels für Component Based Systems
 Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt werden:
 
 1. Plug-Ins generieren (in der `.genmodel`-Datei auf dem `ComponentBasedSystem` `Rechtsklick > Generate All` ausführen)
-2. Plug-Ins exportieren (in der `MANIFEST.MF`-Datei im *ComponentBasedSystem*-Projekt unter `Exporting > Export Wizard`)
+2. Plug-Ins exportieren (in der `MANIFEST.MF`-Datei im *ComponentBasedSystem*-Projekt unter `Exporting > Export Wizard` *alle* Plug-Ins auswählen und in das Verzeichnis `eclipse/CBS-PlugIn-Export` im Repo exportieren)
 3. Eclipse schließen
 4. Plug-Ins in Eclipse kopieren (in den `Eclipse/Plugins`)
 5. Eclipse starten
