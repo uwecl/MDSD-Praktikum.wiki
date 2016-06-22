@@ -1,4 +1,16 @@
 Verschiedene Aspekte des Metamodels für Component Based Systems
+
+## Änderungen am Metamodell
+Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt werden:
+
+1. Plug-Ins generieren (in der `.genmodel`-Datei auf dem `ComponentBasedSystem` `Rechtsklick > Generate All` ausführen)
+2. Plug-Ins exportieren (in der `MANIFEST.MF`-Datei im *ComponentBasedSystem*-Projekt unter `Exporting > Export Wizard`)
+3. Eclipse schließen
+4. Plug-Ins in Eclipse kopieren (in den `Eclpise/Plugins`)
+5. Eclipse starten
+6. Änderungen im Wiki dokumentieren: [Changelog](https://github.com/uwecl/MDSD-Praktikum/wiki/Changelog)
+7. Git-Commit erstellen (Wenn möglich Issue verlinken)
+
 ## Constraints (WIP)
 ### AssemblyContextConsistent
 > If the roles of two assembly
