@@ -35,4 +35,4 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 ## Xtend
 ### Code Generation
 
-+ (https://christiandietrich.wordpress.com/2011/07/29/xtend2-code-generators-with-non-xtext-models/)[https://christiandietrich.wordpress.com/2011/07/29/xtend2-code-generators-with-non-xtext-models/]
++ [https://christiandietrich.wordpress.com/2011/07/29/xtend2-code-generators-with-non-xtext-models/](https://christiandietrich.wordpress.com/2011/07/29/xtend2-code-generators-with-non-xtext-models/)
