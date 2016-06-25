@@ -42,4 +42,5 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 + [Code Generation mit Xtend (Uni Marburg)](http://www.mathematik.uni-marburg.de/~swt/ws12/mdd/files/Folien121212.pdf)
 + [Code Generation mit Xtend II (Uni Marburg)](https://www.uni-marburg.de/fb12/swt/lehre/files/mddma1415/MDD4MA141203.pdf)
 + [Code Generation mit Xtend (Uni Kiel)](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtend+1b+-+Code+Generation)
-+ [Code Gerneration mit Xtend (itemis / Uni Jena)](http://www.informatik.uni-jena.de/dbis/lehre/ss2013/skat/2013-SoSE_VorlesungUniJena_3a_CodeGenWithXtend.pdf)
++ [Code Generation mit Xtend (itemis / Uni Jena)](http://www.informatik.uni-jena.de/dbis/lehre/ss2013/skat/2013-SoSE_VorlesungUniJena_3a_CodeGenWithXtend.pdf)
++ [Code Generation Eclipse-Tutorial](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.xtext.doc%2Fcontents%2F030-tutorial-next-steps.html)
