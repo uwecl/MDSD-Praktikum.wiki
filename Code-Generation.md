@@ -13,7 +13,7 @@ Bei Problemen mit OCL muss beachtet werden, dass die Initialisierung von OCL man
 + [https://www.eclipse.org/forums/index.php?t=msg&th=526868&goto=1112295&#msg_1112295](https://www.eclipse.org/forums/index.php?t=msg&th=526868&goto=1112295&#msg_1112295)
 
 ### Pivot Delegates
->If you have textual OCL embedded within Ecore models you need to register the EMF delegates so that EMF gets, calls or validates dispatch the embedded OCL to the OCL delegates. The required registrations may be provided by `OCLDelegateDomain.initialize(ResourceSet)` from the 'org.eclipse.ocl.examples.pivot.delegate` package.
+>If you have textual OCL embedded within Ecore models you need to register the EMF delegates so that EMF gets, calls or validates dispatch the embedded OCL to the OCL delegates. The required registrations may be provided by `OCLDelegateDomain.initialize(ResourceSet)` from the `org.eclipse.ocl.examples.pivot.delegate` package.
 
 >This may be invoked with a null argument to install the registrations in the global EPackage.Registry rather than a specified local registry.
 
