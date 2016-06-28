@@ -12,6 +12,8 @@
 * [http://wiki.eclipse.org/OCL/FAQ#How_do_I_learn_OCL.3F.]
 (http://wiki.eclipse.org/OCL/FAQ#How_do_I_learn_OCL.3F.)
 
+* [Embedded OCL Issue](https://wiki.eclipse.org/OCL/FAQ#Embedded_OCL_Issues)
+
 ## Xtext
 
 * [https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html](https://www.eclipse.org/Xtext/documentation/102_domainmodelwalkthrough.html)
