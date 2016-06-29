@@ -17,6 +17,10 @@ Xtext muss via Maven eingebunden werden. Dazu folgenden Codeschnipsel im POM-Fil
         <version>2.10.0</version>
      </dependency>
 
+### Code Generation
+
++ [https://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend](https://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend)
+
 ## ALT
 In Eclipse muss (wenn nicht bereits geschehen) die Xtend Umgebung installiert werden (`Help > Install Modelling Components`).
 
