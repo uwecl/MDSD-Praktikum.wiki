@@ -1,5 +1,23 @@
 # Model-to-Code Generation mit Xtend
 
+## NEU
+Installiert werden muss:
+
++ Xtend
++ Xtext
++ Maven
+
+### Maven
+Xtext muss via Maven eingebunden werden. Dazu folgenden Codeschnipsel im POM-File im `<dependencies>`-Tag einfügen [[1] ](http://mvnrepository.com/artifact/org.eclipse.xtext/org.eclipse.xtext/2.10.0):
+
+    <!-- https://mvnrepository.com/artifact/org.eclipse.xtext/org.eclipse.xtext -->
+    <dependency>
+        <groupId>org.eclipse.xtext</groupId>
+        <artifactId>org.eclipse.xtext</artifactId>
+        <version>2.10.0</version>
+     </dependency>
+
+## ALT
 In Eclipse muss (wenn nicht bereits geschehen) die Xtend Umgebung installiert werden (`Help > Install Modelling Components`).
 
 Das Erstellen einer Xtend-Klasse für die M2C-Transformation wird in diesem [Tutorial](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtend+1b+-+Code+Generation) beschrieben.
