@@ -1,7 +1,10 @@
 # Model-to-Code Generation mit Xtend
 
-## NEU
-Installiert werden muss:
+## Ohne MWE2-Workflow
+Verwendet wird das Projekt `CBSCodeGenerationSimple`.
+
+### Installation
+In Eclipse müssen folgende Plug-Ins installiert sein:
 
 + Xtend
 + Xtext
@@ -17,11 +20,19 @@ Xtext muss via Maven eingebunden werden. Dazu folgenden Codeschnipsel im POM-Fil
         <version>2.10.0</version>
      </dependency>
 
-### Code Generation
+### Code-Generation
+Die Code-Generation findet in den beiden Xtend-Dateien `Generation.xtend` und `Generator.xtend` statt. Ausgeführt werden muss die Datei `Generation.xtend` via Rechtsklick `Run as > Java Application`.
 
-+ [https://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend](https://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend)
+Die Generation findet derzeit ohne Workflow statt, weil dieser nicht zum Laufen gebracht werden konnte. Deshalb wird in der Datei `Generation.xtend` das Eingabemodell (`inputModels/mfs.componentbasedsystem`) mittels Xtend "händisch" eingelesen. Anschließend wird der `IGenerator` `Generator.xtend` aufgerufen, welcher die eigentliche Code-Generation durchführt.
 
-## ALT
+Angelehnt ist diese einfache Projektstruktur an:
++ [IGenerator](https://christiandietrich.wordpress.com/2011/07/29/xtend2-code-generators-with-non-xtext-models/)
++ [Einlesen des Eingabemodells](https://stackoverflow.com/questions/12458852/load-emf-model-instance-in-xtend)
+
+
+## mit MWE2-Workflow (derzeit nicht lauffähig)
+Verwendet wird das Projekt `CBSCodeGeneration`.
+
 In Eclipse muss (wenn nicht bereits geschehen) die Xtend Umgebung installiert werden (`Help > Install Modelling Components`).
 
 Das Erstellen einer Xtend-Klasse für die M2C-Transformation wird in diesem [Tutorial](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtend+1b+-+Code+Generation) beschrieben.
