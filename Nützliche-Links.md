@@ -46,3 +46,5 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 + [Code Generation mit Xtend (Uni Kiel)](http://rtsys.informatik.uni-kiel.de/confluence/display/TUT/Xtend+1b+-+Code+Generation)
 + [Code Generation mit Xtend (itemis / Uni Jena)](http://www.informatik.uni-jena.de/dbis/lehre/ss2013/skat/2013-SoSE_VorlesungUniJena_3a_CodeGenWithXtend.pdf)
 + [Code Generation Eclipse-Tutorial](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.xtext.doc%2Fcontents%2F030-tutorial-next-steps.html)
+
++ [New lines in Xtend](https://stackoverflow.com/questions/32440020/how-to-have-the-after-separator-in-xtend-just-behind-last-item)
