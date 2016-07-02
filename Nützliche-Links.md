@@ -36,6 +36,7 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 
 ## Xtend
 + [https://maxrohde.com/2011/11/06/xtend-tutorial/](https://maxrohde.com/2011/11/06/xtend-tutorial/)
++ [https://www.eclipse.org/xtend/documentation/index.html](https://www.eclipse.org/xtend/documentation/index.html)
 + [Newlines in Xtend](https://stackoverflow.com/questions/32440020/how-to-have-the-after-separator-in-xtend-just-behind-last-item)
 
 ### Code Generation
