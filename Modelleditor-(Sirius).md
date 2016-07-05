@@ -1,6 +1,10 @@
 # Installation
 Über `Help > ...` Sirius installieren (wenn nicht bereits geschehen).
 
+# Sirius Projekt
+Das Projekt wurde nach Anleitung dieses [Tutorials](https://wiki.eclipse.org/Sirius/Tutorials/StarterTutorial#Start_creating_a_diagram_editor_with_Sirius) eingerichtet.
+
+Es wird dafür eine *Innere Eclipse Instanz* mit dem `ComponentBasedSystem`-Projekt gestartet.
 
 # Testen des Modelleditors
 Zum Testen des Modelleditors geht man wie folgt vor:
