@@ -2,6 +2,7 @@
 
 * [http://www.vogella.com/tutorials/EclipseEMF/article.html](http://www.vogella.com/tutorials/EclipseEMF/article.html)
 * [https://www.eclipse.org/ecoretools/doc/index.html](https://www.eclipse.org/ecoretools/doc/index.html)
+* [EMF Dos #5: Use multiple ECores, not Sub-packages](http://eclipsesource.com/blogs/2013/03/19/emf-dos-and-don´ts-5/)
 
 ### Metamodel Editor
 * [http://www.kermeta.org/docs/html.chunked/KermetaEMFTutorial/ch03.html](http://www.kermeta.org/docs/html.chunked/KermetaEMFTutorial/ch03.html)
