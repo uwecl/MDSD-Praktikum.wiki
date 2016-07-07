@@ -48,7 +48,7 @@ Die Interfaces der beiden Rollen im `DelegationConnector` müssen gleich sein
 
 #### Same Interface Delegated 
 Eine der beiden Rollen des `DelegationConnector `muss gleichzeitig eine Rolle der `CompositeComponent `sein, welche den `DelegationConnector `aggregiert.
-`Includes `für den `providedrole sequence `Typ und `IncludesAll` da `requiredrole` den `OrderedSet` Typ hat.
+`IncludesAll` da `requiredrole` und `providedrole` den `OrderedSet` Typ hat.
 
     invariant SameInterfaceDelegated : self.delegationconnector->
     forAll( d | d.role->includes(providedrole) or d.role->includesAll(requiredrole));
