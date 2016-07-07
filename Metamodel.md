@@ -13,16 +13,14 @@ Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt 
 8. Git-Commit erstellen (Wenn möglich Issue verlinken)
 
 ## Constraints (WIP)
-### AssemblyContextConsistent
+### SameParentContainerOrLinkedContainerOfconnectedAssemblyContexts
 > If the roles of two assembly
 > contexts are connected by an assembly connector they either have to be allocated on the
 > same container or the containers on which they are allocated have to be linked. 
 
-    context AllocationContext
-    AssemblyConnectors->forall( a | a.RequiredRole.GetContainer() == a.ProvidedRole.GetContainer() || 
-    isLinked(a.RequiredRole.GetContainer(), a.ProvidedRole.GetContainer())
+Sorgt dafür, dass die `AssemblyContexts `eines `AssemblyConnectors` entweder auf demselben `Container` allokiert sind, oder deren Container durch einen `Link` verbunden sind
+.
 
-TODO: Queries (Wie kann man auf AssemblyConnectors zugreifen?)
 ### NestedComponentAllocation
 > Note that assembly contexts that are not a direct part of a system but reside within a composite component cannot be allocated on containers.
 
