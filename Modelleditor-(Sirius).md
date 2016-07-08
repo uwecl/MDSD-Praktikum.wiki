@@ -6,11 +6,6 @@ Das Projekt wurde nach Anleitung dieses [Tutorials](https://wiki.eclipse.org/Sir
 
 Es wird dafür eine *Innere Eclipse Instanz* mit dem `ComponentBasedSystem`-Projekt gestartet.
 
-## Subpackages im `.ecore`-Modell
-**Sirius unterstützt *keine* Subpackages im `.ecore`-Modell!**
-
-[Stackoverflow: Generating separate ecore files for the subepackages](https://stackoverflow.com/questions/38046082/generating-the-separate-ecore-files-for-the-sub-epackes-present-in-the-existing)
-
 # Testen des Modelleditors
 Zum Testen des Modelleditors geht man wie folgt vor:
 
