@@ -53,3 +53,4 @@ Kleines [Paper] (http://digbib.ubka.uni-karlsruhe.de/volltexte/documents/1670337
 ## Sirius
 + [Eclipse Tutorial: Start creating a diagram editor with Sirius](https://wiki.eclipse.org/Sirius/Tutorials/StarterTutorial#Start_creating_a_diagram_editor_with_Sirius)
 + [Eclipse Advanced Tutorial](https://wiki.eclipse.org/Sirius/Tutorials/AdvancedTutorial#)
++ [Sirius Specifier Manual](https://www.eclipse.org/sirius/doc/specifier/Sirius%20Specifier%20Manual.html)
