@@ -12,7 +12,7 @@ Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt 
 7. Modell-Instanz (Media File System) entsprechend anpassen
 8. Git-Commit erstellen (Wenn möglich Issue verlinken)
 
-## Constraints (WIP)
+## Constraint
 ### SameParentContainerOrLinkedContainerOfconnectedAssemblyContexts
 > If the roles of two assembly
 > contexts are connected by an assembly connector they either have to be allocated on the
@@ -58,6 +58,9 @@ Die Anzahl der Rollen einer `CompositeComponent` muss gleich der Anzahl der `Del
 		
     invariant RoleCount :
     self.delegationconnector->size() = self.requiredrole->size() + self.providedrole->size();  
+
+### Editor-Constraint: InterfaceInheritanceCyclicDependency
+Durch die Interface-Vererbung dürfen keine kreisförmigen Abhängigkeiten entstehen. In der Rekursion darf außerdem keine Endlosschleife entstehen, deswegen wird immer das aktuelle Element an die Liste der zu überprüfenden Interfaces angehängt. (Constraint schlägt fehl, wenn eines dieser Elemente in der inherited Liste vorkommt)
 
 ## Metamodel-Editor 
 
