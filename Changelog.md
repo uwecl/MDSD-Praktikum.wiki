@@ -42,3 +42,5 @@
 
 + `Components`können nun 1..* `ProvividedRoles` besitzen. 
 >  Components have a name and provide interfaces to other components)
+
++ Änderung im Editor-Branch: Interfaces können von anderen Interfaces erben (Selbstreferenz)
