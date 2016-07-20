@@ -10,7 +10,7 @@ Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt 
 5. Eclipse starten
 6. Änderungen im Wiki dokumentieren: [Changelog](https://github.com/uwecl/MDSD-Praktikum/wiki/Changelog)
 7. Modell-Instanz (Media File System) entsprechend anpassen (*MFSmerged*)
-8. Git-Commit erstellen (Wenn möglich Issue verlinken)
+8. Git-Commit erstellen (Wenn möglich Issue verlinken und sprechende Commit-Message wählen.)
 
 ## Constraint
 ### SameParentContainerOrLinkedContainerOfconnectedAssemblyContexts
