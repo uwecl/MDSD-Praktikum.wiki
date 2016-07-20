@@ -9,7 +9,7 @@ Nach Änderungen am Metamodell müssen folgende Dinge angepasst / durchgeführt 
 4. Plug-Ins in Eclipse kopieren (in den Ordner `Eclipse/Plugins`)
 5. Eclipse starten
 6. Änderungen im Wiki dokumentieren: [Changelog](https://github.com/uwecl/MDSD-Praktikum/wiki/Changelog)
-7. Modell-Instanz (Media File System) entsprechend anpassen
+7. Modell-Instanz (Media File System) entsprechend anpassen (*MFSmerged*)
 8. Git-Commit erstellen (Wenn möglich Issue verlinken)
 
 ## Constraint
