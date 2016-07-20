@@ -1,5 +1,5 @@
 # Allgemeines
-Die Modelltransformation in das Palladio Modell (PCM) wird mit ATL realisiert. Nähere Information dazu findet man in der [Eclipse Dokumentation zu ATL](https://www.eclipse.org/atl/documentation/).
+~~Die Modelltransformation in das Palladio Modell (PCM) wird mit ATL realisiert. Nähere Information dazu findet man in der [Eclipse Dokumentation zu ATL](https://www.eclipse.org/atl/documentation/).~~
 
 Die Implementierung der Transformation befindet sich im Branch [modelTransformation](https://github.com/uwecl/MDSD-Praktikum/tree/modelTransformation).
 
